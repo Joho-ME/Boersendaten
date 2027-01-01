@@ -1,5 +1,5 @@
 {
-  "erzeugt_utc": "2026-12-31 01:40",
+  "erzeugt_utc": "2027-01-01 01:53",
   "quelle": "Alpha Vantage (Tagesdaten, Schlusskurse in Handelswährung)",
   "symbole": {
     "VWCE.DEX": {
@@ -68,40 +68,40 @@
     "SPY": {
       "name": "SPDR S&P 500 (S&P-500-Ersatz)",
       "rolle": "markt",
-      "datum": "2026-12-30",
-      "schluss": 729.61,
-      "veraenderung_1t_pct": -0.9,
-      "veraenderung_5t_pct": -0.66,
-      "veraenderung_1m_pct": -1.28,
-      "veraenderung_3m_pct": -4.5,
-      "veraenderung_6m_pct": -2.04,
+      "datum": "2026-12-31",
+      "schluss": 723.41,
+      "veraenderung_1t_pct": -0.85,
+      "veraenderung_5t_pct": -2.27,
+      "veraenderung_1m_pct": -2.09,
+      "veraenderung_3m_pct": -6.01,
+      "veraenderung_6m_pct": -3.71,
       "veraenderung_12m_pct": null,
-      "historie_tage": 136,
-      "sma50": 736.0922,
-      "abstand_sma50_pct": -0.88,
-      "volatilitaet_20t_pct": 1.28,
+      "historie_tage": 137,
+      "sma50": 735.0986,
+      "abstand_sma50_pct": -1.59,
+      "volatilitaet_20t_pct": 1.29,
       "typische_wochenschwankung_pct": 3.13,
       "hoch_100t": 779.09,
       "tief_100t": 688.57,
-      "sma200": 734.0359,
-      "sma200_datum": "2026-12-30",
-      "abstand_sma200_pct": -0.6
+      "sma200": 734.3356,
+      "sma200_datum": "2026-12-31",
+      "abstand_sma200_pct": -1.49
     },
     "QQQ": {
       "name": "Invesco QQQ (Nasdaq-100-Ersatz)",
       "rolle": "markt",
-      "datum": "2026-12-30",
-      "schluss": 669.63,
-      "veraenderung_1t_pct": -0.75,
-      "veraenderung_5t_pct": -1.13,
-      "veraenderung_1m_pct": -0.06,
-      "veraenderung_3m_pct": -9.76,
-      "veraenderung_6m_pct": -6.03,
+      "datum": "2026-12-31",
+      "schluss": 662.52,
+      "veraenderung_1t_pct": -1.06,
+      "veraenderung_5t_pct": -2.69,
+      "veraenderung_1m_pct": -0.56,
+      "veraenderung_3m_pct": -11.61,
+      "veraenderung_6m_pct": -8.34,
       "veraenderung_12m_pct": null,
-      "historie_tage": 136,
-      "sma50": 669.4434,
-      "abstand_sma50_pct": 0.03,
-      "volatilitaet_20t_pct": 1.72,
+      "historie_tage": 137,
+      "sma50": 668.1898,
+      "abstand_sma50_pct": -0.85,
+      "volatilitaet_20t_pct": 1.73,
       "typische_wochenschwankung_pct": 2.26,
       "hoch_100t": 759.66,
       "tief_100t": 608.45
@@ -109,8 +109,8 @@
   },
   "devisen": {
     "EUR/USD": {
-      "datum": "2026-12-30",
-      "schluss": 1.0598
+      "datum": "2026-12-31",
+      "schluss": 1.054
     }
   },
   "fehler": [],

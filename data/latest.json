@@ -1,5 +1,5 @@
 {
-  "erzeugt_utc": "2027-01-01 01:53",
+  "erzeugt_utc": "2027-01-02 01:57",
   "quelle": "Alpha Vantage (Tagesdaten, Schlusskurse in Handelswährung)",
   "symbole": {
     "VWCE.DEX": {
@@ -109,7 +109,7 @@
   },
   "devisen": {
     "EUR/USD": {
-      "datum": "2026-12-31",
+      "datum": "2027-01-01",
       "schluss": 1.054
     }
   },
